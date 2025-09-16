@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Transport Tracker</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootswatch/4.5.2/lux/bootstrap.min.css">
+</head>
+<body class="container mt-4">
+    <h1 class="text-center text-info">🚗 Transport Tracker</h1>
+    <hr>
+    <form th:action="@{/saveTransport}" th:object="${transport}" method="post" class="col-md-6 mx-auto">
+        <div class="form-group">
+            <label>Mode</label>
+            <input type="text" th:field="*{mode}" class="form-control" placeholder="Flight, Train, Taxi" required />
+        </div>
+        <div class="form-group">
+            <label>Details</label>
+            <input type="text" th:field="*{details}" class="form-control" placeholder="Flight No, Train No, Car Rental" />
+        </div>
+        <div class="form-group">
+            <label>Date</label>
+            <input type="date" th:field="*{date}" class="form-control" required />
+        </div>
+        <button type="submit" class="btn btn-info btn-block">Save Transport</button>
+    </form>
+    <hr>
+    <table class="table table-hover">
+        <thead class="thead-dark">
+            <tr>
+                <th>Mode</th>
+                <th>Details</th>
+                <th>Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:each="t : ${transports}">
+                <td th:text="${t.mode}"></td>
+                <td th:text="${t.details}"></td>
+                <td th:text="${t.date}"></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

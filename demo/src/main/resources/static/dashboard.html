@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Trip Planner Dashboard</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootswatch/4.5.2/lux/bootstrap.min.css">
+</head>
+<body class="container mt-4">
+    <h1 class="text-center text-info">🌍 Trip Planner Dashboard</h1>
+    <hr>
+
+    <div class="row text-center">
+        <!-- Plan Trip -->
+        <div class="col-md-4 mb-4">
+            <div class="card border-primary shadow">
+                <div class="card-body">
+                    <h4 class="card-title text-primary">✈️ Plan Trip</h4>
+                    <p class="card-text">Add your destinations, travel dates, and budget.</p>
+                    <a th:href="@{/trip}" class="btn btn-primary btn-block">Go</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Itinerary -->
+        <div class="col-md-4 mb-4">
+            <div class="card border-success shadow">
+                <div class="card-body">
+                    <h4 class="card-title text-success">🗺️ Itinerary</h4>
+                    <p class="card-text">Create a day-by-day plan for your journey.</p>
+                    <a th:href="@{/itinerary}" class="btn btn-success btn-block">Go</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Accommodation -->
+        <div class="col-md-4 mb-4">
+            <div class="card border-warning shadow">
+                <div class="card-body">
+                    <h4 class="card-title text-warning">🏨 Accommodation</h4>
+                    <p class="card-text">Track your hotels, stays, and bookings.</p>
+                    <a th:href="@{/accommodation}" class="btn btn-warning btn-block">Go</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Food Plan -->
+        <div class="col-md-4 mb-4">
+            <div class="card border-danger shadow">
+                <div class="card-body">
+                    <h4 class="card-title text-danger">🍴 Food Plan</h4>
+                    <p class="card-text">List restaurants & meals for your trip.</p>
+                    <a th:href="@{/food}" class="btn btn-danger btn-block">Go</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Budget -->
+        <div class="col-md-4 mb-4">
+            <div class="card border-dark shadow">
+                <div class="card-body">
+                    <h4 class="card-title text-dark">💰 Budget</h4>
+                    <p class="card-text">Keep track of expenses and stay on budget.</p>
+                    <a th:href="@{/budget}" class="btn btn-dark btn-block">Go</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Transport -->
+        <div class="col-md-4 mb-4">
+            <div class="card border-info shadow">
+                <div class="card-body">
+                    <h4 class="card-title text-info">🚗 Transport</h4>
+                    <p class="card-text">Save your flights, trains, and rental cars.</p>
+                    <a th:href="@{/transport}" class="btn btn-info btn-block">Go</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+    <div class="text-center">
+        <a th:href="@{/logout}" class="btn btn-outline-danger">Logout</a>
+    </div>
+</body>
+</html>
